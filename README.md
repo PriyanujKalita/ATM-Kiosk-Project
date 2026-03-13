@@ -3,14 +3,14 @@ This Python program simulates a simple Bank Account Management System that allow
 
 The system allows the user to perform the following operations:
 
-Check Balance
+Check Balance:
 The user can view the current balance available in their bank account.
 
-Deposit Money
+Deposit Money:
 The user can add money to their account. The deposited amount is added to the existing balance and the updated balance is displayed.
 
-Withdraw Money
+Withdraw Money:
 The user can withdraw money from their account. The program checks whether the account has sufficient funds before allowing the withdrawal.
 
-Update PIN
+Update PIN:
 The user can change their account PIN to a new one for security purposes.
